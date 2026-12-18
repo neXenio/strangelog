@@ -1,0 +1,6 @@
+dateTime: '2026-12-18T14:12:03.848Z'
+component: all
+kind: security
+description: >-
+  Upgrade glob to 14.0.9 and minimatch to 11, fixing GHSA-3g3m-2fjr-6pw4,
+  GHSA-qxr8-q827-836c and GHSA-c859-jr93-m5j4 in file matching

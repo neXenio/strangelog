@@ -48,11 +48,11 @@
     "oxlint": "^1.87.0",
     "oxlint-tsgolint": "^7.0.2003",
     "typescript": "^7.0.2",
-    "vite": "^8.3.3",
+    "vite": "^8.3.8",
     "vitest": "^5.0.3"
   },
   "dependencies": {
-    "glob": "^13.0.6",
+    "glob": "^14.0.9",
     "inquirer": "^14.2.3",
     "js-yaml": "^5.4.3",
     "semver": "^7.8.5",
